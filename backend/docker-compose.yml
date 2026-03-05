@@ -1,0 +1,6 @@
+services:
+  engineering-api:
+    build: .
+    container_name: engineering-excellence-api
+    ports:
+      - "8000:8000"

@@ -1,0 +1,155 @@
+{
+  "timestamp_utc": "2026-03-05T05:11:04Z",
+  "operations_total": 16,
+  "operations_2xx": 16,
+  "avg_latency_ms": 1.18,
+  "p95_latency_ms": 1.42,
+  "before_dashboard": {
+    "technical_leads": 0,
+    "engineering_standards": 0,
+    "ai_patterns": 0,
+    "ai_governance_events": 0,
+    "blockchain_integrations": 0,
+    "architecture_decisions": 0,
+    "technical_risks": {
+      "open": 0,
+      "mitigated": 0,
+      "accepted": 0
+    },
+    "risk_priorities": {
+      "low": 0,
+      "medium": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "kpis": 0,
+    "improvement_initiatives": 0,
+    "autonomous_jobs": 0,
+    "field_hardware_integrations": 0,
+    "field_data_pipelines": 0,
+    "authenticity_controls": 0
+  },
+  "after_dashboard": {
+    "technical_leads": 1,
+    "engineering_standards": 1,
+    "ai_patterns": 1,
+    "ai_governance_events": 1,
+    "blockchain_integrations": 1,
+    "architecture_decisions": 1,
+    "technical_risks": {
+      "open": 0,
+      "mitigated": 1,
+      "accepted": 0
+    },
+    "risk_priorities": {
+      "low": 0,
+      "medium": 0,
+      "high": 1,
+      "critical": 0
+    },
+    "kpis": 1,
+    "improvement_initiatives": 1,
+    "autonomous_jobs": 1,
+    "field_hardware_integrations": 1,
+    "field_data_pipelines": 1,
+    "authenticity_controls": 1
+  },
+  "operations": [
+    {
+      "method": "GET",
+      "path": "/dashboard",
+      "status": 200,
+      "latency_ms": 5.79
+    },
+    {
+      "method": "POST",
+      "path": "/governance/technical-leads",
+      "status": 201,
+      "latency_ms": 1.22
+    },
+    {
+      "method": "POST",
+      "path": "/governance/engineering-standards",
+      "status": 201,
+      "latency_ms": 0.72
+    },
+    {
+      "method": "POST",
+      "path": "/ai/agentic-standards",
+      "status": 201,
+      "latency_ms": 0.81
+    },
+    {
+      "method": "POST",
+      "path": "/ai/governance-events",
+      "status": 201,
+      "latency_ms": 0.79
+    },
+    {
+      "method": "POST",
+      "path": "/ai/authenticity-controls",
+      "status": 201,
+      "latency_ms": 1.04
+    },
+    {
+      "method": "POST",
+      "path": "/digital-assets/integrations",
+      "status": 201,
+      "latency_ms": 1.42
+    },
+    {
+      "method": "POST",
+      "path": "/digital-assets/architecture-decisions",
+      "status": 201,
+      "latency_ms": 0.77
+    },
+    {
+      "method": "POST",
+      "path": "/field-ops/autonomous-jobs",
+      "status": 201,
+      "latency_ms": 0.83
+    },
+    {
+      "method": "POST",
+      "path": "/field-ops/hardware-integrations",
+      "status": 201,
+      "latency_ms": 0.78
+    },
+    {
+      "method": "POST",
+      "path": "/field-ops/data-pipelines",
+      "status": 201,
+      "latency_ms": 0.76
+    },
+    {
+      "method": "POST",
+      "path": "/delivery/technical-risks",
+      "status": 201,
+      "latency_ms": 0.88
+    },
+    {
+      "method": "PATCH",
+      "path": "/delivery/technical-risks/4f9240e9-b4b3-414d-94bf-c11484748c90/status?status=mitigated",
+      "status": 200,
+      "latency_ms": 0.86
+    },
+    {
+      "method": "POST",
+      "path": "/maturity/kpis",
+      "status": 201,
+      "latency_ms": 0.89
+    },
+    {
+      "method": "POST",
+      "path": "/maturity/improvement-initiatives",
+      "status": 201,
+      "latency_ms": 0.7
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard",
+      "status": 200,
+      "latency_ms": 0.65
+    }
+  ]
+}
